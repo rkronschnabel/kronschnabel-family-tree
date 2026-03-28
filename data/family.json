@@ -1,0 +1,234 @@
+{
+  "people": [
+    {
+      "id": "1",
+      "name": "Heinrich Kronschnabel",
+      "parentId": null,
+      "born": "1845",
+      "died": "1912",
+      "birthPlace": "Straubing, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Patriarch of the Kronschnabel family. A master carpenter who emigrated from Straubing to Munich in 1868.",
+      "spouse": {
+        "name": "Wilhelmine Baur",
+        "born": "1848",
+        "died": "1920",
+        "birthPlace": "Regensburg, Bavaria, Germany"
+      }
+    },
+    {
+      "id": "2",
+      "name": "Friedrich Kronschnabel",
+      "parentId": "1",
+      "born": "1870",
+      "died": "1944",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Eldest son of Heinrich. Worked as an engineer and helped build Munich's early tram network.",
+      "spouse": {
+        "name": "Clara Huber",
+        "born": "1872",
+        "died": "1950",
+        "birthPlace": "Augsburg, Bavaria, Germany"
+      }
+    },
+    {
+      "id": "3",
+      "name": "Margarethe Kronschnabel",
+      "parentId": "1",
+      "born": "1873",
+      "died": "1955",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Second child of Heinrich. Trained as a seamstress and ran a small tailoring shop in Munich.",
+      "spouse": {
+        "name": "Johann Müller",
+        "born": "1869",
+        "died": "1930",
+        "birthPlace": "Nuremberg, Bavaria, Germany"
+      }
+    },
+    {
+      "id": "4",
+      "name": "Ernst Kronschnabel",
+      "parentId": "1",
+      "born": "1877",
+      "died": "1940",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Youngest son of Heinrich. A schoolteacher who moved to Hamburg in 1905.",
+      "spouse": {
+        "name": "Greta Fischer",
+        "born": "1880",
+        "died": "1955",
+        "birthPlace": "Bremen, Germany"
+      }
+    },
+    {
+      "id": "5",
+      "name": "Karl Kronschnabel",
+      "parentId": "2",
+      "born": "1895",
+      "died": "1960",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Eldest child of Friedrich. Served in WWI and later became a civil servant in Munich.",
+      "spouse": {
+        "name": "Anna Weber",
+        "born": "1898",
+        "died": "1975",
+        "birthPlace": "Munich, Bavaria, Germany"
+      }
+    },
+    {
+      "id": "6",
+      "name": "Elsa Kronschnabel",
+      "parentId": "2",
+      "born": "1898",
+      "died": "1985",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Daughter of Friedrich. Studied piano and taught music lessons for over 40 years.",
+      "spouse": {
+        "name": "Franz Bauer",
+        "born": "1895",
+        "died": "1960",
+        "birthPlace": "Salzburg, Austria"
+      }
+    },
+    {
+      "id": "7",
+      "name": "Werner Kronschnabel",
+      "parentId": "2",
+      "born": "1902",
+      "died": "1978",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Youngest child of Friedrich. An architect who designed several notable buildings in Munich after WWII.",
+      "spouse": {
+        "name": "Liesel Klein",
+        "born": "1905",
+        "died": "1990",
+        "birthPlace": "Stuttgart, Germany"
+      }
+    },
+    {
+      "id": "8",
+      "name": "Hilda Kronschnabel",
+      "parentId": "4",
+      "born": "1905",
+      "died": "1980",
+      "birthPlace": "Hamburg, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Only child of Ernst. Raised in Hamburg and worked as a nurse during WWII.",
+      "spouse": {
+        "name": "Gustav Hoffmann",
+        "born": "1900",
+        "died": "1965",
+        "birthPlace": "Hamburg, Germany"
+      }
+    },
+    {
+      "id": "9",
+      "name": "Otto Kronschnabel",
+      "parentId": "5",
+      "born": "1920",
+      "died": "2005",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Son of Karl. Emigrated to the United States in 1952, settling in Chicago where he worked as a mechanic.",
+      "spouse": {
+        "name": "Maria Braun",
+        "born": "1923",
+        "died": "2010",
+        "birthPlace": "Munich, Bavaria, Germany"
+      }
+    },
+    {
+      "id": "10",
+      "name": "Rosa Kronschnabel",
+      "parentId": "5",
+      "born": "1923",
+      "died": "2008",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Daughter of Karl. Stayed in Munich, worked as a librarian for 35 years.",
+      "spouse": null
+    },
+    {
+      "id": "11",
+      "name": "Hans Kronschnabel",
+      "parentId": "7",
+      "born": "1928",
+      "died": "2015",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Son of Werner. Followed his father into architecture, specializing in residential design.",
+      "spouse": {
+        "name": "Ingeborg Schreiber",
+        "born": "1930",
+        "died": "2018",
+        "birthPlace": "Freiburg, Germany"
+      }
+    },
+    {
+      "id": "12",
+      "name": "Ingrid Kronschnabel",
+      "parentId": "7",
+      "born": "1932",
+      "died": "2020",
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Daughter of Werner. Became a professor of history at the University of Munich.",
+      "spouse": {
+        "name": "Walter Neumann",
+        "born": "1928",
+        "died": "2005",
+        "birthPlace": "Berlin, Germany"
+      }
+    },
+    {
+      "id": "13",
+      "name": "Klaus Kronschnabel",
+      "parentId": "9",
+      "born": "1945",
+      "died": null,
+      "birthPlace": "Chicago, Illinois, USA",
+      "photo": "photos/placeholder.svg",
+      "bio": "Son of Otto. Born in Chicago, grew up in the United States. Retired electrical engineer.",
+      "spouse": {
+        "name": "Brigitte Lange",
+        "born": "1948",
+        "died": null,
+        "birthPlace": "Cologne, Germany"
+      }
+    },
+    {
+      "id": "14",
+      "name": "Dieter Kronschnabel",
+      "parentId": "11",
+      "born": "1950",
+      "died": null,
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Son of Hans. Software engineer, moved to Berlin in 1980 and helped build Germany's early internet infrastructure.",
+      "spouse": {
+        "name": "Ursula Vogel",
+        "born": "1952",
+        "died": null,
+        "birthPlace": "Hannover, Germany"
+      }
+    },
+    {
+      "id": "15",
+      "name": "Renate Kronschnabel",
+      "parentId": "11",
+      "born": "1953",
+      "died": null,
+      "birthPlace": "Munich, Bavaria, Germany",
+      "photo": "photos/placeholder.svg",
+      "bio": "Daughter of Hans. Artist and illustrator, lives in Vienna, Austria.",
+      "spouse": null
+    }
+  ]
+}

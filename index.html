@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kronschnabel Family Tree</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ── Top bar ─────────────────────────────────────────── -->
+  <header id="top-bar">
+    <h1>
+      <span>The</span>
+      Kronschnabel Family Tree
+    </h1>
+
+    <div class="search-wrap">
+      <!-- Search icon -->
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+           stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"/>
+        <line x1="17" y1="17" x2="22" y2="22"/>
+      </svg>
+      <input id="search" type="search" placeholder="Search family member…"
+             autocomplete="off" spellcheck="false" />
+      <span id="no-match">No match found</span>
+    </div>
+
+    <p class="hint">Scroll to zoom &nbsp;·&nbsp; Drag to pan &nbsp;·&nbsp; Click to explore</p>
+  </header>
+
+  <!-- ── Tree canvas ──────────────────────────────────────── -->
+  <svg id="tree-canvas" aria-label="Kronschnabel family tree diagram"></svg>
+
+  <!-- ── Profile panel ────────────────────────────────────── -->
+  <aside id="profile-panel" role="complementary" aria-label="Family member profile">
+
+    <div class="panel-header">
+      <h2>Profile</h2>
+      <button id="close-panel" aria-label="Close profile panel">&#x2715;</button>
+    </div>
+
+    <div class="panel-photo-wrap">
+      <img id="profile-photo" src="photos/placeholder.svg" alt="" />
+    </div>
+
+    <div class="panel-body">
+
+      <p id="profile-name"></p>
+
+      <div class="panel-field">
+        <label>Born &amp; Died</label>
+        <span id="profile-dates"></span>
+      </div>
+
+      <div class="panel-field">
+        <label>Birthplace</label>
+        <span id="profile-birthplace"></span>
+      </div>
+
+      <div class="panel-divider"></div>
+
+      <p id="bio-text"></p>
+
+      <div class="panel-divider"></div>
+
+      <!-- Spouse -->
+      <section id="spouse-section" hidden>
+        <div class="panel-field">
+          <label>Spouse</label>
+          <span id="profile-spouse-name"></span>
+        </div>
+        <div class="panel-field">
+          <label>Spouse Dates</label>
+          <span id="profile-spouse-dates"></span>
+        </div>
+      </section>
+
+      <!-- Parents -->
+      <section id="parents-section" class="relatives-section" hidden>
+        <h3>Parents</h3>
+        <div id="parent-chips"></div>
+      </section>
+
+      <!-- Siblings -->
+      <section id="siblings-section" class="relatives-section" hidden>
+        <h3>Siblings</h3>
+        <div id="sibling-chips"></div>
+      </section>
+
+      <!-- Children -->
+      <section id="children-section" class="relatives-section" hidden>
+        <h3>Children</h3>
+        <div id="child-chips"></div>
+      </section>
+
+    </div><!-- /panel-body -->
+  </aside>
+
+  <!-- ── Scripts ──────────────────────────────────────────── -->
+  <!-- D3 v7 -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <!-- App -->
+  <script src="js/data.js"></script>
+  <script src="js/tree.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
